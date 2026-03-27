@@ -113,6 +113,7 @@
 - 若你希望把某一模块推进，请告诉我你希望优先推进的端和模块。
 
 ## 7. 使用说明
+
 - 📱 体验方式：可联系作者获取体验账号/环境，或自行安装仓库提供的 APK 进行体验
 - ✅ 允许免费使用、学习和研究
 - ⚠️ 传播、分发需获得作者书面授权
@@ -130,11 +131,7 @@
 | iOS 截图 1                               | iOS 截图 2                               | iOS 截图 3                               | iOS 截图 4                               | iOS 截图 5                               |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | ![iOS 截图 1](./images/ios/IMG_0053.PNG) | ![iOS 截图 2](./images/ios/IMG_0054.PNG) | ![iOS 截图 3](./images/ios/IMG_0055.PNG) | ![iOS 截图 4](./images/ios/IMG_0056.PNG) | ![iOS 截图 5](./images/ios/IMG_0057.PNG) |
-| ![iOS 截图 6](./images/ios/IMG_0058.PNG) | ![iOS 截图 7](./images/ios/IMG_0059.PNG) | ![iOS 截图 8](./images/ios/IMG_0060.PNG) | ![iOS 截图 9](./images/ios/IMG_0069.png) |                                          |
-
-**浮窗演示动图（iOS）**
-
-![iOS 浮窗演示 GIF](./images/ios/9.gif)
+| ![iOS 截图 6](./images/ios/IMG_0058.PNG) | ![iOS 截图 7](./images/ios/IMG_0059.PNG) | ![iOS 截图 8](./images/ios/IMG_0060.PNG) | ![iOS 截图 9](./images/ios/IMG_0069.png) | <img src="./images/ios/9.gif" width="180" alt="iOS 浮窗演示 GIF" /> |
 
 ---
 
@@ -145,8 +142,4 @@
 | Android 截图 1                            | Android 截图 2                            | Android 截图 3                            | Android 截图 4                            | Android 截图 5                            |
 | ----------------------------------------- | ----------------------------------------- | ----------------------------------------- | ----------------------------------------- | ----------------------------------------- |
 | ![Android 截图 1](./images/android/1.jpg) | ![Android 截图 2](./images/android/2.jpg) | ![Android 截图 3](./images/android/3.jpg) | ![Android 截图 4](./images/android/4.jpg) | ![Android 截图 5](./images/android/5.jpg) |
-| ![Android 截图 6](./images/android/6.jpg) | ![Android 截图 7](./images/android/7.jpg) | ![Android 截图 8](./images/android/8.jpg) |                                           |                                           |
-
-**浮窗演示动图（Android）**
-
-![Android 浮窗演示 GIF](./images/android/9.gif)
+| ![Android 截图 6](./images/android/6.jpg) | ![Android 截图 7](./images/android/7.jpg) | ![Android 截图 8](./images/android/8.jpg) | <img src="./images/android/9.gif" width="180" alt="Android 浮窗演示 GIF" /> |                                           |
