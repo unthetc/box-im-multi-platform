@@ -121,23 +121,20 @@
 
 ## 8. 运行截图与浮窗演示
 
-截图使用相对路径即可正常显示。视频请勿使用指向仓库内文件的普通 Markdown 链接（会打开代码托管站的「文件页」而非媒体流，浏览器往往无法播放），请使用下方 **raw 直链** 或内嵌播放器。
-
-> 下列视频地址默认指向本仓库在 Gitee（`[unthetc/box-im-multi-platform](https://gitee.com/unthetc/box-im-multi-platform)`）的 `master` 分支 raw 文件；若分支不同，请把链接中的分支名改成你的默认分支。
+截图和动图均使用仓库内相对路径展示。
 
 ### iOS
 
 **运行截图**
 
-| iOS 截图 1 | iOS 截图 2 | iOS 截图 3 |
-| ---------- | ---------- | ---------- |
-| ![iOS 截图 1](./images/ios/IMG_0053.PNG) | ![iOS 截图 2](./images/ios/IMG_0054.PNG) | ![iOS 截图 3](./images/ios/IMG_0055.PNG) |
-| ![iOS 截图 4](./images/ios/IMG_0056.PNG) | ![iOS 截图 5](./images/ios/IMG_0057.PNG) | ![iOS 截图 6](./images/ios/IMG_0058.PNG) |
-| ![iOS 截图 7](./images/ios/IMG_0059.PNG) | ![iOS 截图 8](./images/ios/IMG_0060.PNG) | ![iOS 截图 9](./images/ios/IMG_0069.png) |
+| iOS 截图 1                               | iOS 截图 2                               | iOS 截图 3                               | iOS 截图 4                               | iOS 截图 5                               |
+| ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
+| ![iOS 截图 1](./images/ios/IMG_0053.PNG) | ![iOS 截图 2](./images/ios/IMG_0054.PNG) | ![iOS 截图 3](./images/ios/IMG_0055.PNG) | ![iOS 截图 4](./images/ios/IMG_0056.PNG) | ![iOS 截图 5](./images/ios/IMG_0057.PNG) |
+| ![iOS 截图 6](./images/ios/IMG_0058.PNG) | ![iOS 截图 7](./images/ios/IMG_0059.PNG) | ![iOS 截图 8](./images/ios/IMG_0060.PNG) | ![iOS 截图 9](./images/ios/IMG_0069.png) |                                          |
 
-**浮窗演示视频（iOS，MOV）**
+**浮窗演示动图（iOS）**
 
-若内嵌播放器未显示或无法播放：[在新标签打开原始 MOV（raw）](https://gitee.com/unthetc/box-im-multi-platform/raw/master/framework/images/ios/1.mov)（Safari / 部分环境对 MOV 支持较好；也可下载后用系统播放器打开）。
+![iOS 浮窗演示 GIF](./images/ios/9.gif)
 
 ---
 
@@ -145,11 +142,11 @@
 
 **运行截图**
 
-| Android 截图 1 | Android 截图 2 | Android 截图 3 | Android 截图 4 |
-| -------------- | -------------- | -------------- | -------------- |
-| ![Android 截图 1](./images/android/1.jpg) | ![Android 截图 2](./images/android/2.jpg) | ![Android 截图 3](./images/android/3.jpg) | ![Android 截图 4](./images/android/4.jpg) |
-| ![Android 截图 5](./images/android/5.jpg) | ![Android 截图 6](./images/android/6.jpg) | ![Android 截图 7](./images/android/7.jpg) | ![Android 截图 8](./images/android/8.jpg) |
+| Android 截图 1                            | Android 截图 2                            | Android 截图 3                            | Android 截图 4                            | Android 截图 5                            |
+| ----------------------------------------- | ----------------------------------------- | ----------------------------------------- | ----------------------------------------- | ----------------------------------------- |
+| ![Android 截图 1](./images/android/1.jpg) | ![Android 截图 2](./images/android/2.jpg) | ![Android 截图 3](./images/android/3.jpg) | ![Android 截图 4](./images/android/4.jpg) | ![Android 截图 5](./images/android/5.jpg) |
+| ![Android 截图 6](./images/android/6.jpg) | ![Android 截图 7](./images/android/7.jpg) | ![Android 截图 8](./images/android/8.jpg) |                                           |                                           |
 
-**浮窗演示视频（Android，MP4）**
+**浮窗演示动图（Android）**
 
-若内嵌播放器未显示或无法播放：[在新标签打开原始 MP4（raw）](https://gitee.com/unthetc/box-im-multi-platform/raw/master/framework/images/android/9.mp4)。
+![Android 浮窗演示 GIF](./images/android/9.gif)
