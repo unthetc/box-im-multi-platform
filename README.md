@@ -143,3 +143,7 @@
 | ----------------------------------------- | ----------------------------------------- | ----------------------------------------- | ----------------------------------------- | ----------------------------------------- |
 | ![Android 截图 1](./images/android/1.jpg) | ![Android 截图 2](./images/android/2.jpg) | ![Android 截图 3](./images/android/3.jpg) | ![Android 截图 4](./images/android/4.jpg) | ![Android 截图 5](./images/android/5.jpg) |
 | ![Android 截图 6](./images/android/6.jpg) | ![Android 截图 7](./images/android/7.jpg) | ![Android 截图 8](./images/android/8.jpg) | <img src="./images/android/9.gif" width="180" alt="Android 浮窗演示 GIF" /> |                                           |
+
+## 技术支持
+
+<img src="./images/qrcode.jpg" width="240" alt="联系方式二维码" />
