@@ -1,0 +1,24 @@
+{
+  "name": "app-harmonyos",
+  "version": "1.0.0",
+  "description": "基于 HarmonyOS + ArkTS + ArkUI 的即时通讯客户端，实现与 `box-im-android-kotlin` / `box-im-ios-swift` / `im-uniapp` **功能与行为完全对齐** 的 Harmony 版本。",
+  "main": "index.js",
+  "scripts": {
+    "strip-comments": "node scripts/strip-arkts-comments.cjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/parser": "^7.29.2",
+    "@babel/traverse": "^7.29.0",
+    "acorn": "^8.16.0",
+    "decomment": "^0.9.5",
+    "esbuild": "^0.28.0",
+    "esprima": "^4.0.1",
+    "js-tokens": "^10.0.0",
+    "strip-comments": "^2.0.1",
+    "typescript": "^5.4.5"
+  }
+}

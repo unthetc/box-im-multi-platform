@@ -1,0 +1,15 @@
+{
+  modelVersion: "6.0.2",
+  name: "box-im-harmony",
+  version: "1.0.0",
+  description: "HarmonyOS ArkTS 版本盒子 IM 客户端",
+  license: "",
+  author: "",
+  main: "",
+  dependencies: {
+    "@ohos/webrtc": "1.0.0",
+    "@pura/harmony-utils": "1.3.2",
+    "@abner/refresh": "^1.4.7",
+  },
+  devDependencies: {},
+}

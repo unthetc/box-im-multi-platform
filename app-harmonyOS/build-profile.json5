@@ -1,0 +1,61 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "material": {
+          "certpath": "/Users/edy/.ohos/config/openharmony/default_box-im-harmony_mKsAUTkHv2IguStRKN8Uk-RugTp6K-irJcVtdf29z94=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "00000018FC6D604527FBED6E60F08A7C71A3A3CF7190D998CB3A8B810DC425977ADEDA7B6E7A97FE",
+          "profile": "/Users/edy/.ohos/config/openharmony/default_box-im-harmony_mKsAUTkHv2IguStRKN8Uk-RugTp6K-irJcVtdf29z94=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/edy/.ohos/config/openharmony/default_box-im-harmony_mKsAUTkHv2IguStRKN8Uk-RugTp6K-irJcVtdf29z94=.p12",
+          "storePassword": "0000001875B453FE7F5E3BAE453083BC5E8C18BD447C78BC9332910A66B668825F6C18D60E806399"
+        }
+      },
+      {
+        "name": "8Ro8SV66NFCfYl15YT5kkP7T3ow2AyhIf8xTQgVWzmc",
+        "material": {
+          "certpath": "/Users/edy/.ohos/config/openharmony/auto_ohos_8Ro8SV66NFCfYl15YT5kkP7T3ow2AyhIf8xTQgVWzmc_app-harmonyOS_com.boxim.cdxjharm.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B49A6026AE8F270309716791AAB5D3C25BA1BDE2870E3D00B6A30BDEA2A3F31C14808D07DE1C525",
+          "profile": "/Users/edy/.ohos/config/openharmony/auto_ohos_8Ro8SV66NFCfYl15YT5kkP7T3ow2AyhIf8xTQgVWzmc_app-harmonyOS_com.boxim.cdxjharm.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/edy/.ohos/config/openharmony/auto_ohos_8Ro8SV66NFCfYl15YT5kkP7T3ow2AyhIf8xTQgVWzmc_app-harmonyOS_com.boxim.cdxjharm.p12",
+          "storePassword": "0000001B470B4BE19E3AFB9400455BDAD8F893E28D36AE48207BD87142976821F62A819DD7CEADDB872931"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "8Ro8SV66NFCfYl15YT5kkP7T3ow2AyhIf8xTQgVWzmc",
+        "compileSdkVersion": "6.0.2(22)",
+        "compatibleSdkVersion": "6.0.2(22)",
+        "runtimeOS": "HarmonyOS"
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

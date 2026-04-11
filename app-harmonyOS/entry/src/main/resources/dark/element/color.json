@@ -1,0 +1,29 @@
+{
+  "color": [
+    { "name": "start_window_background", "value": "#000000" },
+    { "name": "tab_selected", "value": "#0A84FF" },
+    { "name": "tab_unselected", "value": "#8E8E93" },
+    { "name": "text_primary", "value": "#E5E5EA" },
+    { "name": "text_secondary", "value": "#AEAEB2" },
+    { "name": "text_tertiary", "value": "#636366" },
+    { "name": "error", "value": "#FF453A" },
+    { "name": "badge_background", "value": "#FF453A" },
+    { "name": "badge_text", "value": "#FFFFFF" },
+    { "name": "button_success", "value": "#32D74B" },
+    { "name": "button_danger", "value": "#FF453A" },
+    { "name": "button_neutral", "value": "#8E8E93" },
+    { "name": "chat_screen_background", "value": "#1C1C1E" },
+    { "name": "chat_bubble_background", "value": "#2C2C2E" },
+    { "name": "chat_quote_background", "value": "#3A3A3C" },
+    { "name": "chat_tools_panel_background", "value": "#2C2C2E" },
+    { "name": "popup_menu_divider", "value": "#48484A" },
+    { "name": "overlay_scrim", "value": "#80000000" },
+    { "name": "message_locate_highlight", "value": "#3A3A1E" },
+    { "name": "message_multi_select_selected", "value": "#1A3A52" },
+    { "name": "call_screen_background", "value": "#000000" },
+    { "name": "call_floating_bar_background", "value": "#2C2C2E" },
+    { "name": "call_text_primary", "value": "#FFFFFF" },
+    { "name": "call_text_secondary", "value": "#AEAEB2" },
+    { "name": "call_text_tertiary", "value": "#636366" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "app": {
+    "bundleName": "com.boxim.cdxjharm",
+    "patchVersionCode": 2000003,
+    "versionCode": 1
+  },
+  "module": {
+    "name": "entry",
+    "type": "hotreload"
+  }
+}

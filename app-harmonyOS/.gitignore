@@ -1,0 +1,40 @@
+# ==================== DevEco Studio / IDE ====================
+.idea/
+*.iml
+*.ipr
+*.iws
+.deveco/
+
+# ==================== Hvigor 构建缓存与报告 ====================
+.hvigor/
+*.hvigor-cache
+
+# ==================== OHPM 依赖（类似 node_modules） ====================
+oh_modules/
+
+# ==================== 构建产物 ====================
+build/
+**/build/
+**/intermediates/
+**/outputs/
+**/generated/
+*.hap
+*.app
+
+# ==================== 本地与签名配置（勿提交敏感信息） ====================
+local.properties
+*.p12
+*.keystore
+*.jks
+*.cer
+*.p7b
+signature/
+
+# ==================== 系统与临时 ====================
+.DS_Store
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
