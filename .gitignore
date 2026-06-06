@@ -38,8 +38,11 @@ release/
 
 # Local configuration
 local.properties
+**/local.properties
 *.keystore
 *.jks
+agconnect-services.json
+release.keystore
 
 # ==================== Node.js / 前端项目 ====================
 # Node modules
@@ -79,6 +82,12 @@ local.properties
 **/oh_modules/
 *.hap
 *.app
+**/app-harmonyOS/cert/
+**/app-harmonyOS/material/
+*.p12
+*.p7b
+*.cer
+*.csr
 
 # ==================== 其他 ====================
 # 系统文件

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ==================== 主题色  ==================== -->
+    <!-- $im-color-primary: #3e45d7 -->
+    <color name="primary">#3E45D7</color>
+    <color name="primary_light_1">#5158DB</color>
+    <color name="primary_light_2">#656ADF</color>
+    <color name="primary_light_3">#787DE3</color>
+    <color name="primary_light_4">#8B8FE7</color>
+    <color name="primary_light_5">#9FA2EB</color>
+    <color name="primary_light_6">#B2B4EF</color>
+    <color name="primary_light_7">#C5C7F3</color>
+    <color name="primary_light_8">#D8DAF7</color>
+    <color name="primary_light_9">#ECECFB</color>
+    <color name="primary_dark_1">#383EC2</color>
+    <color name="primary_dark_2">#3237AC</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- ==================== 状态色 ==================== -->
+    <!-- $im-color-success: #18bc37 -->
+    <color name="success">#18BC37</color>
+    <color name="success_light">#E8F5E9</color>
+    <!-- $im-color-warning: #f3a73f -->
+    <color name="warning">#F3A73F</color>
+    <color name="warning_light">#FFF3E0</color>
+    <!-- $im-color-danger: #e43d33 -->
+    <color name="danger">#E43D33</color>
+    <color name="error">#E43D33</color>
+    <color name="error_light">#FFEBEE</color>
+    <!-- $im-color-info: #8f939c -->
+    <color name="info">#8F939C</color>
+    <color name="info_light">#E3F2FD</color>
+
+    <!-- ==================== 文字色 ==================== -->
+    <!-- $im-text-color: #000000 -->
+    <color name="text_primary">#000000</color>
+    <!-- $im-text-color-light: #6a6a6a -->
+    <color name="text_secondary">#6A6A6A</color>
+    <!-- $im-text-color-lighter: #909399 -->
+    <color name="text_hint">#909399</color>
+    <!-- $im-text-color-lighter-extra: #c7c7c7 -->
+    <color name="text_disabled">#C7C7C7</color>
+
+    <!-- ==================== 边框色 ==================== -->
+    <!-- $im-border: #F0F0F0 -->
+    <color name="border">#F0F0F0</color>
+    <!-- $im-border-light: #EDEDED -->
+    <color name="border_light">#EDEDED</color>
+    <!-- $im-border-lighter: #DCDCDC -->
+    <color name="border_lighter">#DCDCDC</color>
+    <!-- $im-border-lighter-extra: #B9B9B9 -->
+    <color name="border_lighter_extra">#B9B9B9</color>
+    <color name="divider">#F0F0F0</color>
+
+    <!-- ==================== 背景色 ==================== -->
+    <!-- $im-bg: #f8f9ff -->
+    <color name="background">#F8F9FF</color>
+    <color name="background_white">#FFFFFF</color>
+    <!-- $im-bg-active: #f7f8fc -->
+    <color name="background_active">#F7F8FC</color>
+    <!-- $im-bg-input: #fafafa -->
+    <color name="background_input">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F0F0F0</color>
+
+    <!-- ==================== 特殊功能色 ==================== -->
+    <!-- 在线状态 -->
+    <color name="online">#18BC37</color>
+    <color name="offline">#9E9E9E</color>
+
+    <!-- 消息气泡 -->
+    <color name="bubble_self">#3E45D7</color>
+    <color name="bubble_other">#F0F0F0</color>
+    <color name="bubble_text_self">#FFFFFF</color>
+    <color name="bubble_text_other">#000000</color>
+
+    <!-- 未读角标 -->
+    <color name="badge_background">#E43D33</color>
+    <color name="badge_text">#FFFFFF</color>
+    <color name="badge_dnd">#9E9E9E</color>
+
+    <!-- 置顶会话 -->
+    <color name="chat_top_background">#F7F8FC</color>
+
+    <!-- Tab 导航 -->
+    <color name="tab_active">#3E45D7</color>
+    <color name="tab_inactive">#909399</color>
+
+    <!-- ==================== 菜单图标背景色 ==================== -->
+    <color name="icon_profile">#6561A4</color>
+    <color name="icon_security">#5DAA31</color>
+    <color name="icon_settings">#1E1342</color>
+    <color name="icon_complaint">#3D13C3</color>
+    <color name="icon_about">#EF975D</color>
+
+    <!-- ==================== 性别图标色 ==================== -->
+    <color name="sex_male">#3E45D7</color>
+    <color name="sex_female">#E43D33</color>
+
+    <!-- ==================== 标签色 ==================== -->
+    <color name="tag_official">#E43D33</color>
+    <color name="tag_company">#FA9D3B</color>
+
+    <!-- ==================== 应用图标背景 ==================== -->
+    <color name="ic_launcher_background">#3E45D7</color>
+</resources>

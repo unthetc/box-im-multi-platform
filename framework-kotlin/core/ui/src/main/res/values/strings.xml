@@ -1,0 +1,1198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ==================== 通用 ==================== -->
+    <string name="app_name">IM</string>
+    <string name="confirm">确认</string>
+    <string name="chat_location_open_external_map">打开外部地图</string>
+    <string name="cancel">取消</string>
+    <string name="save">保存</string>
+    <string name="submit">提交</string>
+    <string name="delete">删除</string>
+    <string name="edit">编辑</string>
+    <string name="search">搜索</string>
+    <string name="clear">清除</string>
+    <string name="back">返回</string>
+    <string name="more">更多</string>
+    <string name="loading">加载中...</string>
+    <string name="retry">重试</string>
+    <string name="unknown_error">未知错误</string>
+    <string name="network_error">网络错误</string>
+    <string name="operation_success">操作成功</string>
+    <string name="operation_failed">操作失败</string>
+
+    <!-- ==================== 登录/注册 ==================== -->
+    <string name="login">登录</string>
+    <string name="register">注册</string>
+    <string name="logout">退出登录</string>
+    <string name="logout_confirm">确认退出?</string>
+    <string name="logout_tip">退出后将无法接收消息通知</string>
+    <string name="username">用户名</string>
+    <string name="password">密码</string>
+    <string name="confirm_password">确认密码</string>
+    <string name="nickname">昵称</string>
+    <string name="phone">手机号</string>
+    <string name="email">邮箱</string>
+    <string name="captcha">验证码</string>
+    <string name="get_captcha">获取验证码</string>
+    <string name="get_code">获取验证码</string>
+    <string name="get_code_lock">%1$d秒后重新获取</string>
+    <string name="remember_password">记住密码</string>
+    <string name="forgot_password">忘记密码?</string>
+    <string name="no_account">还没有账号?</string>
+    <string name="has_account">已有账号?</string>
+    <string name="go_register">去注册</string>
+    <string name="go_login">去登录</string>
+
+    <!-- 重置密码 -->
+    <string name="reset_password">重置密码</string>
+    <string name="reset_pwd_subtitle">验证身份，设置新密码</string>
+    <string name="input_phone_hint">请输入您的手机号码</string>
+    <string name="input_email_hint">请输入您的邮箱</string>
+    <string name="input_code_hint">请输入验证码</string>
+    <string name="input_new_password_hint">新的密码</string>
+    <string name="input_confirm_password_hint">确认密码</string>
+    <string name="input_rule_min_max_chars">%1$d-%2$d个字符</string>
+    <string name="input_rule_max_chars">最多%d个字符</string>
+    <string name="resetting">重置中...</string>
+
+    <!-- 二维码登录确认 -->
+    <string name="qr_login_confirm_title">登录确认</string>
+    <string name="qr_login_web_client">登录 %s网页端</string>
+    <string name="security_tip_title">安全提示</string>
+    <string name="security_tip_content">请确认是您本人在操作，避免账号被盗用</string>
+    <string name="confirm_login">确认登录</string>
+    <string name="cancel_login">取消登录</string>
+    <string name="logging_in">登录中...</string>
+    <string name="cancel_login_confirm_message">确定要取消此次登录吗？</string>
+    
+    <!-- 协议弹窗 -->
+    <string name="policy_dialog_title">服务协议和隐私政策</string>
+    <string name="policy_dialog_content">请你务必认真阅读、充分理解「服务协议」和「隐私政策」各条款，包括但不限于：为了向你提供数据、分享等服务所要获取的权限信息。</string>
+    <string name="policy_dialog_detail">了解详细信息。如您同意，请点击同意开始接受我们的服务。</string>
+    <string name="policy_agree">同意</string>
+    <string name="policy_disagree">暂不使用</string>
+    <string name="user_agreement">《用户协议》</string>
+    <string name="privacy_policy">《隐私政策》</string>
+    <string name="agree_prefix">我已阅读并同意</string>
+    <string name="and_text">和</string>
+    <string name="read_detail_prefix">你可以阅读</string>
+    
+    <!-- 登录输入框 -->
+    <string name="login_username_hint">用户名/手机号/邮箱</string>
+    <string name="login_password_hint">密码</string>
+    
+    <!-- 注册输入框 -->
+    <string name="register_username_hint">用户名</string>
+    <string name="register_nickname_hint">昵称</string>
+    <string name="register_password_hint">密码</string>
+    <string name="register_confirm_password_hint">确认密码</string>
+    
+    <!-- 图形验证码 -->
+    <string name="captcha_image_hint">请输入图形验证码</string>
+    
+    <!-- 启动页/Logo -->
+    <string name="splash_subtitle">即时通讯 · 连接你我</string>
+    
+    <!-- 登录页面扩展 -->
+    <string name="auth_welcome_back">欢迎回来</string>
+    <string name="auth_login_subtitle">登录您的账号，开启聊天之旅</string>
+    <string name="auth_login_now">立即登录</string>
+    <string name="auth_no_account">没有账号？</string>
+    <string name="auth_register_now">立即注册</string>
+    <string name="auth_create_account">创建新账号</string>
+    <string name="auth_has_account">已有账号？</string>
+    <string name="auth_username_rule">%1$d-%2$d位字母、数字或下划线</string>
+    <string name="auth_nickname_rule">%1$d-%2$d个字符</string>
+    <string name="auth_password_rule">%1$d-%2$d位字符</string>
+    <string name="auth_agree_prefix">我已阅读并同意</string>
+    <string name="auth_and">和</string>
+    
+    <!-- 安全/绑定页面扩展 -->
+    <string name="bind_phone_title">绑定手机号</string>
+    <string name="bind_phone_subtitle">绑定手机号后可用于登录和找回密码</string>
+    <string name="bind_phone_label">手机号码</string>
+    <string name="bind_phone_placeholder">请输入11位手机号码</string>
+    <string name="bind_phone_confirm">确认绑定</string>
+    <string name="bind_phone_confirm_title">确认绑定</string>
+    <string name="bind_phone_confirm_message">手机号码绑定后将无法更改，是否确认绑定？</string>
+    <string name="bind_email_title">绑定邮箱</string>
+    <string name="bind_email_subtitle">绑定邮箱后可用于接收重要通知</string>
+    <string name="bind_email_label">邮箱地址</string>
+    <string name="bind_email_placeholder">请输入邮箱地址</string>
+    <string name="bind_email_confirm">确认绑定</string>
+    <string name="bind_email_confirm_title">确认绑定</string>
+    <string name="bind_email_confirm_message">邮箱绑定后将无法更改，是否确认绑定？</string>
+    <string name="bind_code_placeholder">请输入验证码</string>
+    <string name="security_protect_tip">保护您的账号安全</string>
+    <string name="security_password_tip">定期修改密码更安全</string>
+    <string name="security_unregister_tip">注销后数据将无法恢复</string>
+    <string name="security_unregister_confirm_title">确认注销</string>
+    <string name="security_unregister_warning">注销账号后，以下数据将被永久删除：</string>
+    <string name="security_data_list_chat">• 所有聊天记录</string>
+    <string name="security_data_list_friend">• 好友关系和群组</string>
+    <string name="security_data_list_profile">• 个人资料和设置</string>
+    <string name="security_unregister_final_warning">此操作不可撤销，请谨慎操作！</string>
+    <string name="security_confirm_unregister">确认注销</string>
+    
+    <!-- 关于页面扩展 -->
+    <string name="about_slogan">安全 · 高效 · 便捷</string>
+    <string name="about_latest">已是最新</string>
+    <string name="about_copyright">© 2026 %1$s. All rights reserved.</string>
+    
+    <!-- 聊天搜索 -->
+    <string name="search_chat_history">搜索聊天记录</string>
+    <string name="search_chat_content">快速搜索聊天内容</string>
+    <string name="search_chat_hint">搜索聊天</string>
+    <string name="search_no_result">未找到与\"%s\"相关的内容</string>
+    <string name="search_session">会话</string>
+    <string name="search_records">聊天记录</string>
+    <string name="search_session_match">会话名称匹配</string>
+    <string name="search_file_hint">搜索文件名</string>
+    <string name="search_related_count">%d条相关消息</string>
+    
+    <!-- 群通话 -->
+    <string name="group_call_click_invite">点击邀请</string>
+    <string name="group_call_invite_title">邀请成员加入通话</string>
+    <string name="group_call_join_title">是否加入通话?</string>
+    <string name="group_call_initiator">发起人</string>
+    <string name="group_call_in_call">%d人正在通话中</string>
+    <string name="group_call_selected">已选 %d 人</string>
+    <string name="group_me">我</string>
+    <string name="group_create_success_invite">群聊创建成功，快邀请小伙伴进群吧</string>
+
+    <!-- 二维码 -->
+    <string name="qrcode_generating">二维码生成中...</string>
+    <string name="qrcode_no_invite">该群不允许成员邀请加群</string>
+    
+    <!-- 引用消息 -->
+    <string name="quote_recalled">引用内容已撤回</string>
+    <string name="user_card">个人名片</string>
+    <string name="group_card">群名片</string>
+    
+    <!-- 空状态 -->
+    <string name="empty_no_message">暂无消息</string>
+    <string name="empty_chat_emoji">💬</string>
+    <string name="empty_no_image_video">暂无图片与视频</string>
+    <string name="empty_no_contact">暂无联系人</string>
+    <string name="empty_no_member">暂无成员</string>
+    <string name="empty_no_complaint">暂无投诉记录</string>
+    
+    <!-- 好友申请页面 -->
+    <string name="friend_apply_title">申请添加好友</string>
+    <string name="friend_apply_reason">申请理由</string>
+    <string name="friend_remark_title">设置备注</string>
+    <string name="friend_remark_label">备注</string>
+    <string name="friend_verify_message">验证信息</string>
+    <string name="friend_apply_default_msg">我是%1$s</string>
+    
+    <!-- @提醒 -->
+    <string name="at_selector_title">选择要提醒的人</string>
+    <string name="at_all_members">全体成员</string>
+    
+    <!-- 标签 -->
+    <string name="tag_official">官方</string>
+    <string name="chat_draft_prefix">[草稿] </string>
+
+    <!-- ==================== Tab导航 ==================== -->
+    <string name="tab_message">消息</string>
+    <string name="tab_friend">好友</string>
+    <string name="tab_group">群聊</string>
+    <string name="tab_mine">我的</string>
+
+    <!-- ==================== 消息列表 ==================== -->
+    <string name="message_list_title">消息</string>
+    <string name="message_loading">消息接收中...</string>
+    <string name="message_initializing">正在初始化...</string>
+    <string name="message_connecting_socket">正在连接服务器...</string>
+    <string name="message_syncing">正在同步消息...</string>
+    <string name="message_network_switching">网络切换中...</string>
+    <string name="message_reconnecting">您的网络已断开,正在重连...</string>
+    <string name="message_empty_title">还没有聊天</string>
+    <string name="message_empty_content">添加好友或创建群聊，开始精彩的对话吧</string>
+    <string name="message_delete_title">确认删除</string>
+    <string name="message_delete_content">确认删除\'%s\'的聊天记录?</string>
+    <string name="message_at_me">[有人@我]</string>
+    <string name="message_at_all">[@全体成员]</string>
+
+    <!-- 下拉菜单 -->
+    <string name="menu_add_friend">添加好友</string>
+    <string name="friend_add">添加好友</string>
+    <string name="menu_create_group">创建群聊</string>
+    <string name="menu_scan">扫 一 扫</string>
+    <string name="scan">扫 一 扫</string>
+
+    <!-- 长按菜单 -->
+    <string name="menu_delete_chat">删除该聊天</string>
+    <string name="menu_top_chat">置顶该聊天</string>
+    <string name="menu_cancel_top">取消置顶</string>
+    <string name="menu_dnd">消息免打扰</string>
+    <string name="menu_cancel_dnd">新消息提醒</string>
+
+    <!-- ==================== 好友 ==================== -->
+    <string name="friend_list_title">好友</string>
+    <string name="friend_empty_title">还没有好友</string>
+    <string name="friend_empty_content">添加好友，开始精彩的聊天之旅</string>
+    <string name="friend_search_hint">点击搜索好友</string>
+    <string name="friend_new">新的朋友</string>
+    <string name="friend_online">在线好友</string>
+    <string name="friend_nickname_label">昵称:</string>
+
+    <!-- 添加好友 -->
+    <string name="add_friend_title">添加好友</string>
+    <string name="add_friend_search_hint">用户ID/昵称/手机号/邮箱</string>
+    <string name="add_friend_no_result">未搜索到与\'%s\'相关的用户</string>
+    <string name="add_friend_added">已添加</string>
+    <string name="add_friend_already_friend">已是好友</string>
+    <string name="add_friend_waiting">等待对方验证</string>
+    <string name="add_friend_btn">加为好友</string>
+    <string name="add_friend_phone">手机:</string>
+    <string name="add_friend_email">邮箱:</string>
+    <string name="add_friend_id">ID:</string>
+
+    <!-- 好友申请 -->
+    <string name="friend_request_title">新的朋友</string>
+    <string name="friend_request_received">我收到的(%d)</string>
+    <string name="friend_request_sent">我发起的(%d)</string>
+    <string name="friend_request_no_received">您未收到申请</string>
+    <string name="friend_request_no_sent">您未发起申请</string>
+    <string name="friend_request_accept">同意</string>
+    <string name="friend_request_reject">拒绝</string>
+    <string name="friend_request_accepted">已同意</string>
+    <string name="friend_request_rejected">已拒绝</string>
+    <string name="friend_request_waiting">等待验证</string>
+
+    <!-- ==================== 群聊 ==================== -->
+    <string name="group_list_title">群聊</string>
+    <string name="group_empty_title">还没有群聊</string>
+    <string name="group_empty_content">创建或加入群聊，与朋友们一起畅聊吧</string>
+    <string name="group_search_hint">点击搜索群聊</string>
+    <string name="group_create">创建群聊</string>
+    <string name="group_member_count">%d人</string>
+
+    <!-- 群信息 -->
+    <string name="group_info_title">群聊信息</string>
+    <string name="group_name">群聊名称</string>
+    <string name="group_qrcode">群二维码</string>
+    <string name="group_owner">群主</string>
+    <string name="group_remark">群名备注</string>
+    <string name="group_my_nickname">我在本群昵称</string>
+    <string name="group_notice">群公告</string>
+    <string name="group_edit">修改群聊资料</string>
+    <string name="group_dnd">消息免打扰</string>
+    <string name="group_top">置顶聊天</string>
+    <string name="group_history">查找聊天记录</string>
+    <string name="group_share">分享</string>
+    <string name="group_setting">群设置</string>
+    <string name="group_manager">群管理员</string>
+    <string name="group_clear_history">清空聊天记录</string>
+    <string name="group_complaint">投诉</string>
+    <string name="group_send_message">发送消息</string>
+    <string name="group_quit">退出群聊</string>
+    <string name="group_dismiss">解散群聊</string>
+    <string name="group_join">加入群聊</string>
+
+    <!-- 群成员操作 -->
+    <string name="group_member_invite">邀请</string>
+    <string name="group_member_remove">移除</string>
+    <string name="group_member_mute">禁言</string>
+    <string name="group_member_unmute">取消禁言</string>
+    <string name="group_member_view_all">查看全部群成员%d人</string>
+    <string name="view_all_members">查看全部群成员%d人</string>
+    <string name="mute">禁言</string>
+    <string name="unmute">取消禁言</string>
+    
+    <!-- 群成员列表 -->
+    <string name="group_members">群成员</string>
+    <string name="search_member_hint">输入昵称搜索</string>
+    <string name="group_owner_tag">群主</string>
+    <string name="me_tag">我</string>
+    <string name="manager_tag">管理员</string>
+    <string name="muted_tag">禁言中</string>
+    
+    <!-- 群编辑 -->
+    <string name="group_avatar">群聊头像</string>
+    <string name="group_base_info">基本信息</string>
+    <string name="group_personal_settings">个性设置</string>
+    <string name="input_group_name">请输入群聊名称</string>
+    <string name="input_my_nickname">请输入昵称</string>
+    <string name="input_group_notice">请输入群公告</string>
+    <string name="edit_group_info">修改群聊资料</string>
+    <string name="error_group_name_max">群聊名称最多%d个字符</string>
+    <string name="error_group_notice_max">群公告最多%d个字符</string>
+    <string name="error_group_remark_max">群聊备注最多%d个字符</string>
+    <string name="error_group_nickname_max">我在本群昵称最多%d个字符</string>
+    <string name="error_group_name_range">群聊名称长度需在%1$d-%2$d个字符</string>
+    <string name="error_group_not_exists">群聊不存在</string>
+    <string name="success_group_created">群聊创建成功</string>
+    <string name="error_upload_group_avatar_failed">上传头像失败</string>
+    <string name="error_quit_group_failed">退出失败</string>
+    <string name="error_join_group_failed">加入群聊失败</string>
+    <string name="error_dismiss_group_failed">解散失败</string>
+    <string name="error_clear_group_history_failed">清空聊天记录失败</string>
+    <string name="error_remove_member_failed">移除成员失败</string>
+    <string name="error_mute_failed">禁言失败</string>
+    <string name="error_unmute_failed">取消禁言失败</string>
+    
+    <!-- 邀请成员 -->
+    <string name="invite_members">邀请成员</string>
+    <string name="invite">邀请</string>
+    <string name="search_friend_hint">输入好友昵称搜索</string>
+    
+    <!-- 群设置 -->
+    <string name="all_muted">全员禁言</string>
+    <string name="allow_member_invite">允许普通成员邀请好友</string>
+    <string name="allow_member_share_card">允许普通成员分享名片</string>
+    
+    <!-- 群管理员 -->
+    <string name="group_owner_section">群主</string>
+    <string name="manager_section">管理员</string>
+    <string name="remove">移除</string>
+    <string name="add_manager">添加管理员</string>
+    <string name="remove_manager_title">移除群管理员</string>
+    <string name="remove_manager_confirm">确定将\'%s\'从管理员列表中移除吗</string>
+    <string name="select_members">选择成员</string>
+    
+    <!-- 其他群聊相关 -->
+    <string name="view_all_group_members">查看全部%d人</string>
+    <string name="msg_dnd">消息免打扰</string>
+    <string name="chat_top">置顶聊天</string>
+    <string name="chat_history">查找聊天记录</string>
+    <string name="search_history">查找聊天记录</string>
+    <string name="share_group">分享</string>
+    <string name="clean_chat_history">清空聊天记录</string>
+    <string name="clear_chat_history">清空聊天记录</string>
+    <string name="complaint">投诉</string>
+    <string name="send_message">发送消息</string>
+    <string name="quit_group">退出群聊</string>
+    <string name="dissolve_group">解散群聊</string>
+    <string name="join_group">加入群聊</string>
+    <string name="group_settings">群设置</string>
+    <string name="group_managers">群管理员</string>
+    <string name="group_remove_member">移除成员</string>
+    <string name="group_mute_member">禁言成员</string>
+    <string name="group_unmute_member">取消禁言</string>
+    <string name="group_select_member">选择成员</string>
+    <string name="share_group_chat">分享</string>
+    <string name="forward_message">转发消息</string>
+    <string name="select_contact">选择联系人</string>
+    <string name="empty_contact">暂无联系人</string>
+    <string name="recent_contacts">最近联系人</string>
+    <string name="all_contacts">全部联系人</string>
+    <string name="search_contact_hint">搜索联系人</string>
+
+    <!-- ==================== 个人中心 ==================== -->
+    <string name="mine_title">我的</string>
+    <string name="profile_load_failed">加载用户信息失败</string>
+    <string name="mine_username_label">用户名:</string>
+
+    <!-- 菜单 -->
+    <string name="mine_profile">个人资料</string>
+    <string name="mine_security">账号安全</string>
+    <string name="mine_settings">通用设置</string>
+    <string name="mine_complaint">我的投诉</string>
+    <string name="mine_favorites">我的收藏</string>
+    <string name="mine_about">关于我们</string>
+    <string name="mine_qrcode">我的二维码</string>
+
+    <!-- ==================== 收藏中心 ==================== -->
+    <string name="favorite_center_search_placeholder">搜索收藏内容</string>
+    <string name="favorite_center_empty_title">暂无收藏</string>
+    <string name="favorite_center_empty_content">收藏你喜欢的聊天消息，随时查看</string>
+    <string name="favorite_center_empty_emoji">⭐</string>
+
+    <string name="favorite_remove_label">移除收藏</string>
+    <string name="favorite_remove_confirm_content">确定要移除所选收藏吗？</string>
+
+    <string name="favorite_detail_not_found">收藏消息不存在</string>
+    <string name="favorite_detail_file_open_failed">文件打开失败</string>
+
+    <string name="favorite_type_all">全部</string>
+    <string name="favorite_type_text">文本</string>
+    <string name="favorite_type_image">图片</string>
+    <string name="favorite_type_file">文件</string>
+    <string name="favorite_type_video">视频</string>
+    <string name="favorite_type_businessCard">名片</string>
+
+    <string name="open_file">打开文件</string>
+    <string name="language_title">语言</string>
+    <string name="language_chinese">简体中文</string>
+    <string name="language_english">English</string>
+    
+    <!-- 退出登录 -->
+    <string name="logout_confirm_title">确认退出?</string>
+    <string name="logout_confirm_message">退出后将无法接收消息通知</string>
+    <string name="logout_clear_history_title">是否清空聊天记录？</string>
+    <string name="logout_clear_history_message">清空后重新登录将无法恢复本地聊天记录；保留则下次登录可继续查看。</string>
+    <string name="logout_clear_history_and_exit">退出并清空</string>
+    <string name="logout_keep_history">仅退出，保留记录</string>
+    
+    <!-- 头像 -->
+    <string name="avatar">头像</string>
+    
+    <!-- 连接状态 -->
+    <string name="connecting">连接中...</string>
+    <string name="disconnected">未连接</string>
+    
+    <!-- 聊天列表 -->
+    <string name="no_chat_title">还没有聊天</string>
+    <string name="no_chat_content">添加好友或创建群聊，开始精彩的对话吧</string>
+    <string name="start_chat">发起聊天</string>
+    <string name="search_chat_placeholder">搜索聊天</string>
+    <string name="at_me_tip">[有人@我]</string>
+    <string name="chat_company_tag">@%s</string>
+    <string name="chat_sender_prefix">%s: </string>
+    <string name="friend_index_online_symbol">★</string>
+    <string name="friend_nickname_prefix">昵称: %s</string>
+    <string name="profile_user_id_format">ID: %s</string>
+    <string name="profile_sex_male_symbol">♂</string>
+    <string name="profile_sex_female_symbol">♀</string>
+    <string name="badge_99_plus">99+</string>
+
+    <!-- 编辑资料 -->
+    <string name="edit_profile_title">修改我的信息</string>
+    <string name="edit_avatar">头像</string>
+    <string name="edit_username">用户名</string>
+    <string name="edit_company">所属企业</string>
+    <string name="edit_realname">实名认证</string>
+    <string name="edit_phone">手机</string>
+    <string name="edit_email">邮箱</string>
+    <string name="edit_nickname">昵称</string>
+    <string name="edit_nickname_hint">请输入您的昵称</string>
+    <string name="error_profile_nickname_range">昵称长度需在%1$d-%2$d个字符</string>
+    <string name="error_profile_signature_max">个性签名最多%d个字符</string>
+    <string name="edit_sex">性别</string>
+    <string name="edit_sex_male">男</string>
+    <string name="edit_sex_female">女</string>
+    <string name="edit_signature">个性签名</string>
+    <string name="edit_signature_hint">编辑个性签名,展示我的独特态度</string>
+    <string name="edit_go_bindl">去绑定</string>
+    <string name="edit_success">修改成功</string>
+
+    <!-- 账号安全 -->
+    <string name="security_title">账号安全</string>
+    <string name="security_change_password">修改密码</string>
+    <string name="security_bind_phone">绑定手机</string>
+    <string name="security_bind_email">绑定邮箱</string>
+    <string name="security_unregister">注销账号</string>
+
+    <!-- 通用设置 -->
+    <string name="setting_title">通用设置</string>
+    <string name="setting_enabled">已开启</string>
+    <string name="setting_teenager">青少年模式</string>
+    <string name="setting_friend_verify">加好友验证</string>
+    <string name="setting_audio_tip">消息声音提示</string>
+    <string name="self_destruct_timer_title">定时清理</string>
+    <string name="self_destruct_timer_off_option">关闭</string>
+    <string name="self_destruct_timer_off_display">未开启</string>
+    <string name="self_destruct_timer_1day_option">1天</string>
+    <string name="self_destruct_timer_1week_option">1周</string>
+    <string name="self_destruct_timer_1month_option">1月</string>
+    <string name="self_destruct_timer_custom_option">自定义</string>
+    <string name="self_destruct_timer_custom_days_label">自定义天数（1~365）</string>
+    <string name="self_destruct_timer_confirm_enable_title">启用定时清理？</string>
+    <string name="self_destruct_timer_confirm_disable_title">关闭定时清理？</string>
+    <string name="self_destruct_timer_confirm_enable_message">启用后到期将清空本地所有消息记录，且不可恢复。是否继续？</string>
+    <string name="self_destruct_timer_confirm_disable_message">关闭后到期不再清空本地消息记录。是否继续？</string>
+    <string name="self_destruct_timer_1day_display">到期清空：1天</string>
+    <string name="self_destruct_timer_1week_display">到期清空：1周</string>
+    <string name="self_destruct_timer_1month_display">到期清空：1月</string>
+    <string name="self_destruct_timer_custom_display">到期清空：%1$d天</string>
+    <string name="setting_clear_cache">清除缓存</string>
+    <string name="setting_cache_size">缓存大小: %s</string>
+
+    <!-- 青少年模式 -->
+    <string name="teenager_title">青少年模式</string>
+    <string name="teenager_tip">开启青少年模式后，使用时段和功能将受到限制</string>
+    <string name="teenager_set_password">设置密码</string>
+    <string name="teenager_confirm_password">确认密码</string>
+    <string name="teenager_verify_password">验证密码</string>
+    <string name="teenager_password_hint">请输入4位数字密码</string>
+
+    <!-- 关于我们 -->
+    <string name="about_title">关于我们</string>
+    <string name="about_version">当前版本</string>
+    <string name="about_check_update">检查更新</string>
+    <string name="about_privacy">隐私政策</string>
+    <string name="about_terms">用户协议</string>
+
+    <!-- ==================== 聊天 ==================== -->
+    <string name="chat_input_hint">说点什么...</string>
+    <string name="chat_send">发送</string>
+    <string name="chat_text_expand">展开全文</string>
+    <string name="chat_text_collapse">收起</string>
+    <string name="send">发送</string>
+    <string name="chat_hold_to_talk">按住 说话</string>
+    <string name="chat_voice">语音</string>
+    <string name="chat_image">图片</string>
+    <string name="chat_camera">拍照</string>
+    <string name="chat_file">文件</string>
+    <string name="chat_video_call">视频通话</string>
+    <string name="chat_audio_call">语音通话</string>
+    <string name="chat_location">位置</string>
+    <string name="chat_tool_location">位置</string>
+    <string name="chat_location_picker_title">位置</string>
+    <string name="chat_location_picker_pick_hint">点击地图选择位置</string>
+    <string name="chat_location_picker_send_current">发送当前位置</string>
+    <string name="chat_location_picker_send_selected">发送所选位置</string>
+    <string name="chat_location_search_placeholder">搜索地点</string>
+    <string name="chat_card">名片</string>
+
+    <!-- 消息状态 -->
+    <string name="msg_sending">发送中</string>
+    <string name="msg_send_failed">发送失败</string>
+    <string name="msg_recalled">撤回了一条消息</string>
+    <string name="msg_recalled_self">你撤回了一条消息</string>
+    <string name="msg_recalled_other">对方撤回了一条消息</string>
+    <string name="msg_recalled_admin">管理员撤回了一条消息</string>
+    <string name="msg_recalled_member">%1$s撤回了一条消息</string>
+    <string name="msg_uploading">处理中...</string>
+    <string name="msg_delete_title">删除消息</string>
+    <string name="msg_delete_confirm">确认删除消息?</string>
+    <string name="msg_delete_success">删除成功</string>
+    <string name="msg_recall_title">撤回消息</string>
+    <string name="msg_recall_confirm">确认撤回消息?</string>
+    <string name="msg_copy_success">已复制</string>
+    <string name="favorite_saved">已收藏</string>
+    <string name="favorite_removed">已取消收藏</string>
+    <string name="msg_wait_send_success">请等待该消息发送成功后操作</string>
+    <string name="user_default">用户</string>
+
+    <!-- 消息类型描述 -->
+    <string name="msg_type_image">[图片]</string>
+    <string name="msg_type_voice">[语音]</string>
+    <string name="msg_type_video">[视频]</string>
+    <string name="msg_type_file">[文件]</string>
+    <string name="msg_type_merge_forward">[合并转发] 共%1$d条消息</string>
+    <string name="msg_type_location">[位置]</string>
+    <string name="msg_type_user_card">[名片]</string>
+    <string name="msg_type_group_card">[群名片]</string>
+    <string name="msg_type_sticker">[表情]</string>
+    <string name="msg_type_voice_call">[语音通话]</string>
+    <string name="msg_type_video_call">[视频通话]</string>
+    <string name="msg_type_unknown">[不支持的消息类型]</string>
+    <string name="msg_type_default">[消息]</string>
+    <string name="msg_type_group_card_default_name">群聊</string>
+    
+    <!-- 消息菜单项 -->
+    <string name="msg_menu_multi_select">多选</string>
+    <string name="msg_menu_copy">复制</string>
+    <string name="msg_menu_favorite">收藏</string>
+    <string name="msg_menu_unfavorite">取消收藏</string>
+    <string name="msg_menu_translate">翻译</string>
+    <string name="msg_menu_recall">撤回</string>
+    <string name="msg_menu_quote">引用</string>
+    <string name="msg_menu_forward">转发</string>
+    <string name="msg_menu_merge_forward">合并转发</string>
+    <string name="msg_menu_top">置顶</string>
+    <string name="msg_menu_download">下载并打开</string>
+    <string name="msg_menu_locate_quote">定位消息</string>
+    <string name="msg_menu_ocr_extract">提取文字</string>
+    <string name="msg_menu_ocr_translate">提取并翻译</string>
+    <string name="msg_menu_voice_transcribe">转文字</string>
+    <string name="msg_menu_voice_copy_text">复制文字</string>
+    <string name="msg_quote_placeholder">引用了一条消息</string>
+    <string name="msg_translate_pick_target">翻译为</string>
+    <string name="msg_translate_no_available_models">暂无可用离线翻译语言包，请先到设置下载</string>
+    <string name="msg_translate_failed">翻译失败，请稍后重试</string>
+    <string name="msg_translate_translating">翻译中…</string>
+    <string name="msg_translate_same_language">原文与目标语言相同，无需翻译</string>
+    <string name="msg_translate_success_hint">翻译成功，译文已显示在消息下方</string>
+    <string name="msg_translate_target_format">译为 %1$s</string>
+
+    <!-- 语音转文字（语音消息） -->
+    <string name="voice_transcribe_failed">语音转写失败，请稍后重试</string>
+    <string name="voice_transcribe_transcribing">转写中…</string>
+    <string name="voice_transcribe_permission_denied">请在系统设置中允许语音识别权限</string>
+    <string name="chat_location_permission_denied">请在系统设置中允许定位权限</string>
+    <string name="voice_transcribe_no_result">未识别到文字</string>
+    <string name="voice_transcribe_service_unavailable">当前设备未找到语音识别服务，请在系统中启用/安装语音识别（例如 Google 语音服务）后重试</string>
+    <string name="voice_transcribe_vosk_wifi_only">首次使用离线语音转写需下载模型，只支持在 Wi‑Fi 下下载</string>
+    <string name="voice_transcribe_vosk_downloading">下载模型中…</string>
+    <string name="voice_transcribe_vosk_downloading_percent">下载模型中（%1$d%%）</string>
+    <string name="voice_transcribe_vosk_model_failed">离线语音转写模型下载失败，请重试</string>
+
+    <!-- 图片 OCR（第一期） -->
+    <string name="image_ocr_title">图片文字</string>
+    <string name="image_ocr_recognizing">识别中…</string>
+    <string name="image_ocr_translating">翻译中…</string>
+    <string name="image_ocr_copy_all">复制</string>
+    <string name="image_ocr_send_to_input">填入输入框</string>
+    <string name="image_ocr_translate_run">翻译</string>
+    <string name="image_ocr_download_translate_models">下载翻译模型</string>
+    <string name="image_ocr_download_translate_models_hint">首次翻译需联网下载离线语言包（约数十 MB），完成后可本地翻译</string>
+    <string name="image_ocr_checking_translate_resources">正在检查翻译资源…</string>
+    <string name="image_ocr_downloading_translate_models">正在下载翻译模型…</string>
+    <string name="image_ocr_no_text">未识别到文字</string>
+    <string name="image_ocr_failed">识别失败</string>
+    <string name="image_ocr_translate_failed">翻译失败（首次需联网从 Google 下载语言包；请检查网络与 Google Play 服务后重试）</string>
+    <string name="image_ocr_badge_translated">译文</string>
+
+    <!-- 多选消息（聊天界面） -->
+    <string name="chat_selected_count">已选择 %1$d 条消息</string>
+    <string name="chat_select_up_to_here">选择到这里</string>
+    <string name="chat_select_down_to_here">选择到这里</string>
+    <string name="chat_delete_selected_confirm">确定删除所选的 %1$d 条消息？</string>
+    <string name="chat_multi_select_merge_forward">合并转发</string>
+    <string name="chat_multi_select_none">没有可转发的消息</string>
+    <string name="chat_merge_forward_count">%1$d条消息</string>
+
+    <!-- 合并转发 Toast -->
+    <string name="chat_merge_forward_success_all">成功合并转发 %1$d 条消息到 %2$d 个会话</string>
+    <string name="chat_merge_forward_partial">成功转发 %1$d/%2$d 个会话，部分转发失败</string>
+
+    <!-- 合并转发标题 -->
+    <string name="merge_forward_title_group">群聊%1$s的聊天记录</string>
+    <string name="merge_forward_title_private">%1$s和%2$s的聊天记录</string>
+    
+    <!-- 消息状态描述 -->
+    <string name="msg_status_sending">发送中</string>
+    <string name="msg_status_sent">已发送</string>
+    <string name="msg_status_delivered">已送达</string>
+    <string name="msg_status_read">已读</string>
+    <string name="msg_status_failed">发送失败，点击重发</string>
+    <string name="msg_readed_count">%d人已读</string>
+    
+    <!-- 工具面板 -->
+    <string name="tool_file">文件</string>
+    <string name="tool_album">相册</string>
+    <string name="tool_camera">拍摄</string>
+    <string name="tool_video">视频</string>
+    <string name="tool_voice_message">语音消息</string>
+    <string name="tool_receipt_message">回执消息</string>
+    <string name="tool_video_call">视频通话</string>
+    <string name="tool_audio_call">语音通话</string>
+    <string name="tool_group_call">多人通话</string>
+    
+    <!-- 内容描述 (contentDescription) -->
+    <string name="content_desc_keyboard">键盘</string>
+    <string name="content_desc_voice">语音</string>
+    <string name="content_desc_emoji">表情</string>
+    <string name="content_desc_more">更多</string>
+    <string name="content_desc_image">图片消息</string>
+    <string name="content_desc_video_cover">视频封面</string>
+    <string name="content_desc_play">播放</string>
+    <string name="content_desc_pause">暂停</string>
+    <string name="content_desc_file">文件</string>
+    <string name="content_desc_sticker">表情包</string>
+    <string name="content_desc_user_card">个人名片</string>
+    <string name="content_desc_group_card">群名片</string>
+    <string name="content_desc_expired">已过期</string>
+    <string name="content_desc_top">置顶</string>
+    <string name="content_desc_close">关闭</string>
+    <string name="content_desc_call">通话</string>
+    <string name="content_desc_expand">展开</string>
+    <string name="content_desc_collapse">收起</string>
+    <string name="content_desc_cancel">取消</string>
+    <string name="content_desc_cancel_quote">取消引用</string>
+    <string name="content_desc_dnd">免打扰</string>
+    <string name="content_desc_back">返回</string>
+    <string name="content_desc_clear">清除</string>
+    <string name="content_desc_delete">删除</string>
+    <string name="content_desc_add_image">添加图片</string>
+    <string name="content_desc_avatar">头像</string>
+    <string name="content_desc_switch_camera">切换摄像头</string>
+    <string name="content_desc_invite">邀请成员</string>
+    <string name="content_desc_minimize">最小化</string>
+    <string name="content_desc_remove">移除</string>
+    <string name="content_desc_pc_online">电脑在线</string>
+    <string name="content_desc_mobile_online">手机在线</string>
+    <string name="content_desc_image_preview">图片预览</string>
+    
+    <!-- 输入相关 -->
+    <string name="receipt_message">[回执消息]</string>
+    <string name="input_muted_tip">您已被禁言</string>
+    <string name="input_group_dissolved_tip">群聊已解散</string>
+    <string name="input_group_quit_tip">您已不在群聊中</string>
+    <string name="input_group_banned_tip">群聊已被封禁,原因:%s</string>
+    <string name="input_group_all_muted_tip">全员禁言中,只有群主和管理员发言</string>
+    <string name="input_group_muted_tip">您已被群管理员禁言</string>
+    <string name="input_user_banned_tip">对方账号已被封禁,原因:%s</string>
+    
+    <!-- 语音录制 -->
+    <string name="voice_recording">正在录音</string>
+    <string name="voice_hold_to_talk">长按 说话</string>
+    <string name="voice_will_stop">%ds后将停止录音</string>
+    <string name="voice_duration">录音时长: %ds</string>
+    <string name="voice_release_to_cancel">松手取消</string>
+    <string name="voice_release_to_send">松手发送, 上划取消</string>
+    <string name="recalled_message_other">对方撤回了一条消息</string>
+    
+    <!-- 群组相关 -->
+    <string name="group_all_members">全体成员</string>
+    <string name="group_rtc_participants">%d人正在语音通话</string>
+    <string name="group_rtc_join">加入</string>
+    <string name="at_unsupported_message_type">[暂不支持该消息类型]</string>
+    
+    <!-- 表情面板 -->
+    <string name="emoji_search_hint">输入表情名称搜索</string>
+    <string name="emoji_searching">搜索中...</string>
+    <string name="emoji_search_empty_hint">输入关键词搜索表情</string>
+    <string name="emoji_search_no_result">未找到相关表情</string>
+    <string name="emoji_sticker_loading">表情包加载中...</string>
+    <string name="emoji_no_sticker">暂无表情</string>
+    <string name="emoji_search_failed">搜索失败，请稍后重试</string>
+    <!-- 表情面板 Tab -->
+    <string name="emoji_tab_search">搜索</string>
+    <string name="emoji_tab_default">默认</string>
+    <string name="emoji_custom_tab">我的表情</string>
+    <string name="emoji_add_custom">添加表情</string>
+    <string name="emoji_custom_delete_title">删除表情</string>
+    <string name="emoji_custom_delete_message">确定要删除这个自定义表情吗？</string>
+    <string name="emoji_custom_delete_confirm">删除</string>
+    <string name="emoji_custom_top">置顶</string>
+    <string name="emoji_custom_delete_success">删除成功</string>
+    <string name="emoji_custom_top_success">置顶成功</string>
+    
+    <!-- 上传/下载错误 -->
+    <string name="upload_failed_image">图片上传失败: %s</string>
+    <string name="upload_failed_voice">语音上传失败: %s</string>
+    <string name="upload_failed_video">视频上传失败: %s</string>
+    <string name="upload_failed_file">文件上传失败: %s</string>
+    <string name="error_cannot_read_video">无法读取视频文件</string>
+    <string name="error_video_compress_failed">视频处理失败，请重试</string>
+    <string name="error_cannot_read_file">无法读取文件</string>
+
+    <!-- ==================== 投诉 ==================== -->
+    <string name="complaint_title">发起投诉</string>
+    <string name="complaint_history_title">投诉历史</string>
+    <string name="complaint_type">投诉类型</string>
+    <string name="complaint_reason">投诉原因</string>
+    <string name="complaint_desc">详细描述</string>
+    <string name="complaint_evidence">上传证据</string>
+    <string name="complaint_submit">提交投诉</string>
+    <string name="complaint_reason_hint">请选择投诉原因</string>
+    <string name="complaint_content_hint">请填写投诉内容</string>
+    <string name="complaint_upload_wait">请等待图片上传完成</string>
+    <string name="complaint_submit_success_title">感谢您的反馈</string>
+    <string name="complaint_submit_success_subtitle">我们将在3个工作日内审核并反馈结果，感谢您的监督与反馈</string>
+    <string name="complaint_my_history_label">我的投诉</string>
+    <string name="complaint_complete">完成</string>
+    <string name="complaint_uploading">上传中...</string>
+    <string name="complaint_upload_failed">上传失败</string>
+    <string name="complaint_delete_image">删除</string>
+    <string name="complaint_add_image">添加图片</string>
+    <string name="complaint_history_tab_pending">处理中</string>
+    <string name="complaint_history_tab_resolved">已处理</string>
+    <string name="complaint_history_empty_title">暂无投诉记录</string>
+    <string name="complaint_status_pending_tip">我们正在核实您的投诉，请耐心等待反馈结果，感谢您的反馈</string>
+    <string name="complaint_type_other">其他</string>
+    <string name="complaint_type_unknown">未知</string>
+    <string name="complaint_type_fraud_info">发布不实信息</string>
+    <string name="complaint_type_scam">存在欺诈骗钱行为</string>
+    <string name="complaint_type_porn_msg">发送色情信息</string>
+    <string name="complaint_type_ads">发送推销信息</string>
+    <string name="complaint_type_fake_identity">冒充身份</string>
+    <string name="complaint_resolved_done">已处理</string>
+    <string name="complaint_resolved_invalid">无效投诉</string>
+    <string name="complaint_resolved_insufficient">证据不足</string>
+    <string name="complaint_resolved_other">其他</string>
+    <string name="complaint_info_progress_title">投诉进度</string>
+    <string name="complaint_info_reviewing_title">审核中</string>
+    <string name="complaint_info_reviewing_subtitle">我们正在核实您的投诉，请耐心等待反馈结果，感谢您的监督和反馈</string>
+    <string name="complaint_info_initiate_title">发起投诉</string>
+    <string name="complaint_reason_other">其他</string>
+
+    <!-- ==================== 实名认证 ==================== -->
+    <string name="realname_title">实名认证</string>
+    <string name="realname_name">真实姓名</string>
+    <string name="realname_idcard">身份证号</string>
+    <string name="realname_status_none">未认证</string>
+    <string name="realname_status_pending">审核中</string>
+    <string name="realname_status_pass">已认证</string>
+    <string name="realname_status_reject">认证失败</string>
+    <string name="realname_required">您需要完成实名认证</string>
+    <string name="realname_required_tip">依据相关政策要求，您在建群前需要先完成实名认证</string>
+    <string name="realname_go">去实名</string>
+
+    <!-- ==================== 二维码 ==================== -->
+    <string name="qrcode_my_title">我的二维码</string>
+    <string name="qrcode_group_title">群二维码</string>
+    <string name="qrcode_scan_tip">扫一扫上面的二维码，加我为好友</string>
+    <string name="qrcode_group_scan_tip">扫一扫上面的二维码，加入群聊</string>
+    <string name="qrcode_save">保存到相册</string>
+    <string name="qrcode_save_success">二维码已保存到相册</string>
+
+    <!-- ==================== 通话 ==================== -->
+    <string name="call_incoming">来电</string>
+    <string name="call_outgoing">呼叫中</string>
+    <string name="call_connecting">连接中</string>
+    <string name="call_connected">通话中</string>
+    <string name="call_ended">通话结束</string>
+    <string name="call_accept">接听</string>
+    <string name="call_reject">拒绝</string>
+    <string name="call_hangup">挂断</string>
+    <string name="group_call_invite_text">邀请你加入多人通话</string>
+    <string name="group_call_other_members">参与通话的还有:</string>
+    <string name="call_cancel">取消</string>
+    <string name="call_mute">静音</string>
+    <string name="call_speaker">扬声器</string>
+    <string name="call_camera_off">关闭摄像头</string>
+    <string name="call_switch_camera">切换摄像头</string>
+    <string name="call_tip_waiting_accept">等待对方接受邀请...</string>
+    <string name="call_tip_invite_voice">邀请您语音通话...</string>
+    <string name="call_tip_invite_video">邀请您视频通话...</string>
+    <string name="call_tip_connecting">连接中...</string>
+    <string name="call_tip_waiting_members">等待成员加入...</string>
+    <string name="call_end_no_answer">对方无应答</string>
+    <string name="call_end_no_answer_reason">无人接听</string>
+    <string name="call_end_timeout">连接超时</string>
+    <string name="call_end_start_failed">发起通话失败: %s</string>
+    <string name="call_end_you_rejected">您已拒绝通话</string>
+    <string name="call_end_you_cancelled">您已取消呼叫</string>
+    <string name="call_end_you_hangup">您已挂断，通话结束</string>
+    <string name="call_end_peer_cancelled">对方取消了呼叫</string>
+    <string name="call_end_peer_hangup">对方已挂断，通话结束</string>
+    <string name="call_end_you_quit_group">您已退出通话</string>
+    <string name="call_group_invite_you">%s 邀请你加入多人通话</string>
+    <string name="call_error_busy">当前已有通话</string>
+    <string name="call_error_no_call">无通话</string>
+    <string name="call_error_no_incoming">无来电</string>
+    <string name="call_error_operation_busy">操作频繁</string>
+    <string name="call_start_group_failed">发起群通话失败: %s</string>
+    <string name="call_group_nobody_answered">无人接听</string>
+    <string name="call_ended_group_cancelled">通话已取消</string>
+    <string name="call_ended_other_device">已在其他设备接听</string>
+    <string name="call_ended_no_answer_self">您未接听</string>
+    <string name="call_ended_connection_failed">连接失败</string>
+    <string name="call_ended_network">网络异常，通话结束</string>
+    <string name="push_tap_call_inactive">通话已结束或无效</string>
+
+    <!-- ==================== 权限 ==================== -->
+    <string name="permission_camera">需要相机权限才能拍照</string>
+    <string name="permission_microphone">需要麦克风权限才能录音</string>
+    <string name="permission_storage">需要存储权限才能保存文件</string>
+    <string name="permission_notification">需要通知权限才能接收消息提醒</string>
+    <string name="permission_go_settings">去设置</string>
+
+    <!-- ==================== 对话框按钮 ==================== -->
+    <string name="go_realname">去实名</string>
+    <string name="clear_btn">清空</string>
+    <string name="confirm_with_count">确定(%d)</string>
+    <string name="reject_btn">拒绝</string>
+    <string name="accept_btn">同意</string>
+    <string name="exit_btn">退出</string>
+    <string name="dismiss_btn">解散</string>
+    
+    <!-- ==================== 群组对话框 ==================== -->
+    <string name="group_quit_confirm_title">确认退出</string>
+    <string name="group_quit_confirm_content">退出群聊后将不再接受群里的消息，确认退出吗?</string>
+    <string name="group_dismiss_confirm_title">确认解散</string>
+    <string name="group_dismiss_confirm_content">确认要解散群聊\'%s\'吗?</string>
+    <string name="group_clear_history_confirm">确认删除群聊\'%s\'的聊天记录吗?</string>
+    
+    <!-- ==================== 好友对话框 ==================== -->
+    <string name="friend_delete_confirm_title">确认删除</string>
+    <string name="friend_delete_confirm_content">确认删除 \'%s\' 的好友关系吗?</string>
+    <string name="friend_blacklist_confirm_title">加入黑名单</string>
+    <string name="friend_blacklist_confirm_content">您将不再收到对方的消息，确认将 \'%s\' 加入黑名单吗?</string>
+    <string name="friend_clear_history_title">清空聊天记录</string>
+    <string name="friend_clear_history_content">确认删除与 \'%s\' 的聊天记录吗?</string>
+    
+    <!-- ==================== 聊天列表对话框 ==================== -->
+    <string name="chat_delete_confirm_title">确认删除</string>
+    <string name="chat_delete_confirm_content">确认删除\'%s\'的聊天记录?</string>
+    <string name="chat_swipe_top">置顶</string>
+    <string name="chat_swipe_untop">取消置顶</string>
+    <string name="chat_swipe_dnd">免打扰</string>
+    <string name="chat_swipe_notify">提醒</string>
+    <string name="chat_swipe_delete">删除</string>
+    
+    <!-- ==================== 好友请求 ==================== -->
+    <string name="friend_request_received_count">我收到的(%d)</string>
+    <string name="friend_request_sent_count">我发起的(%d)</string>
+    
+    <!-- ==================== 修改密码 ==================== -->
+    <string name="password_old_hint">请输入原密码</string>
+    <string name="password_new_hint">请输入新密码</string>
+    <string name="password_confirm_hint">请再次输入新密码</string>
+    <string name="password_old_label">原密码</string>
+    <string name="password_new_label">新密码</string>
+    <string name="password_confirm_label">确认新密码</string>
+    <string name="password_submitting">提交中...</string>
+    <string name="password_confirm_change">确认修改</string>
+    
+    <!-- ==================== 投诉 ==================== -->
+    <string name="complaint_object">投诉对象</string>
+    <string name="complaint_object_label">投诉对象</string>
+    <string name="complaint_reason_label">投诉原因</string>
+    <string name="complaint_time_label">投诉时间</string>
+    <string name="complaint_content_label">投诉内容</string>
+    <string name="complaint_result_label">处理结果</string>
+    <string name="complaint_info_title">投诉详情</string>
+    <string name="complaint_progress">投诉进度</string>
+    <string name="complaint_status_pending">审核中</string>
+    <string name="complaint_image_evidence">图片证据</string>
+    <string name="complaint_select_reason">请选择投诉原因</string>
+    <string name="complaint_my_history">我的投诉</string>
+    <string name="complaint_thanks">感谢您的反馈</string>
+    <string name="complaint_view_history">查看历史记录</string>
+    
+    <!-- ==================== 实名认证扩展 ==================== -->
+    <string name="realname_id_front">身份证正面（人像面）</string>
+    <string name="realname_id_back">身份证反面（国徽面）</string>
+    <string name="realname_name_hint">请输入真实姓名</string>
+    <string name="realname_idcard_hint">请输入身份证号码</string>
+    <string name="realname_submit">提交认证</string>
+    <string name="realname_resubmit">重新提交</string>
+    <string name="realname_uploading">上传中...</string>
+    <string name="realname_click_upload">点击上传</string>
+    <string name="realname_photo_tip">请确保上传的身份证照片清晰可见</string>
+    
+    <!-- ==================== 系统通知 ==================== -->
+    <string name="system_notify_title">系统通知</string>
+    <string name="system_notify_empty">暂无系统通知</string>
+    <string name="view_detail">查看详情</string>
+    
+    <!-- ==================== 用户信息页 ==================== -->
+    <string name="user_info_title">用户信息</string>
+    <string name="user_info_send_msg">发消息</string>
+    <string name="user_info_video_call">视频通话</string>
+    <string name="user_info_audio_call">语音通话</string>
+    <string name="user_info_add_friend">加为好友</string>
+    <string name="user_info_delete_friend">删除好友</string>
+    <string name="user_info_blacklist">加入黑名单</string>
+    <string name="user_info_remove_blacklist">移出黑名单</string>
+    <string name="user_info_complaint">投诉</string>
+    <string name="user_info_remark">备注</string>
+    <string name="user_info_set_remark">设置备注</string>
+    <string name="user_info_remark_not_set">未设置</string>
+    <string name="user_info_id">ID</string>
+    <string name="user_info_sex">性别</string>
+    <string name="user_info_phone">手机号</string>
+    <string name="user_info_email">邮箱</string>
+    <string name="user_info_signature">个性签名</string>
+    <string name="user_info_source">来源</string>
+    
+    <!-- ==================== 群组扩展 ==================== -->
+    <string name="group_name_hint">请输入群聊名称</string>
+    <string name="group_remark_hint">请输入群名备注</string>
+    <string name="group_notice_hint">请输入群公告</string>
+    <string name="select_friend_hint">请选择至少一位好友</string>
+    <string name="add_members">添加成员</string>
+    <string name="no_addable_member">暂无可添加的成员</string>
+    
+    <!-- ==================== 群通话扩展 ==================== -->
+    <string name="group_call_join_btn">加入</string>
+    <string name="group_call_start">开始(%d)</string>
+    <string name="group_call_select_member">选择通话成员</string>
+    <string name="group_call_no_members">暂无成员</string>
+    <string name="group_call_already_in">已在通话中</string>
+    <string name="group_call_online">在线</string>
+    <string name="group_call_min_members">至少需要选择2人才能发起通话</string>
+    <string name="group_member_list_loading">群成员列表加载中，请稍后再试</string>
+    <string name="new_message_count">%d条新消息</string>
+    <string name="scroll_to_bottom">回到底部</string>
+    
+    <!-- ==================== 聊天历史 ==================== -->
+    <string name="chat_history_title">聊天记录</string>
+    <string name="chat_history_image_video">图片与视频</string>
+    <string name="chat_history_file">文件</string>
+    <string name="chat_history_empty">暂无聊天记录</string>
+    <string name="chat_history_no_image_video">暂无图片与视频</string>
+    <string name="chat_history_no_file">暂无文件</string>
+    <string name="locate_in_chat">在聊天中定位</string>
+    <string name="preview_file">预览文件</string>
+    
+    <!-- ==================== 扫描 ==================== -->
+    <string name="scan_hint">将二维码放入框内，即可自动扫描</string>
+    <string name="scan_result">扫描结果</string>
+    <string name="scan_result_empty">未识别到二维码内容</string>
+    <string name="scan_from_album_failed">相册识别失败，请换一张图片重试</string>
+    
+    <!-- ==================== 登录过期 ==================== -->
+    <string name="login_expired">登录已过期</string>
+    <string name="re_login">重新登录</string>
+    
+    <string name="app_user_banned_prefix">您的账号已被管理员封禁，原因:</string>
+    <string name="app_user_unreg">您的账号已注销</string>
+    
+    <!-- ==================== 表情面板扩展 ==================== -->
+    <string name="emoji_clear">清空</string>
+    
+    <!-- ==================== 文件预览 ==================== -->
+    <string name="file_downloading">下载中...</string>
+    <string name="file_download">下载文件</string>
+    <string name="video_load_failed">视频加载失败</string>
+    
+    <!-- ==================== 引用消息 ==================== -->
+    <string name="quote_title">引用消息</string>
+    
+    <!-- ==================== 浮窗 ==================== -->
+    <string name="connecting_text">连接中</string>
+    
+    <!-- ==================== 消息已读 ==================== -->
+    <string name="msg_read_count">%d人已读</string>
+    
+    <!-- ==================== 错误提示 ==================== -->
+    <string name="error_title">错误</string>
+    <string name="error_qrcode_invalid">二维码信息无效</string>
+    <string name="error_login_failed">登录失败</string>
+    <string name="error_external_link_empty">外部链接为空</string>
+    <string name="error_content_empty">内容为空</string>
+    <string name="error_save_failed">保存失败</string>
+    <string name="error_upload_failed">上传失败</string>
+    <string name="error_load_failed">加载失败</string>
+    <string name="error_send_failed">发送失败</string>
+    <string name="error_recall_failed">撤回消息失败</string>
+    <string name="error_add_manager_failed">添加管理员失败</string>
+    <string name="error_remove_manager_failed">移除管理员失败</string>
+    <string name="error_modify_failed">修改失败</string>
+    <string name="error_invite_failed">邀请失败</string>
+    <string name="error_invalid_group_id">群ID无效</string>
+    <string name="error_load_group_failed">加载群组信息失败</string>
+    <string name="error_upload_avatar_failed">上传头像失败</string>
+    <string name="error_input_group_name">请输入群聊名称</string>
+    <string name="error_select_invite">请选择要邀请的好友</string>
+    <string name="error_captcha">图形验证码错误</string>
+    <string name="error_select_reason">请选择投诉原因</string>
+    <string name="error_input_content">请填写投诉内容</string>
+    <string name="error_wait_upload">请等待图片上传完成</string>
+    <string name="error_submit_failed">提交失败</string>
+    <string name="error_load_auth_failed">加载认证信息失败</string>
+    <string name="error_input_name">请输入真实姓名</string>
+    <string name="error_idcard_format">身份证号码格式不正确</string>
+    
+    <!-- ==================== 成功提示 ==================== -->
+    <string name="success_save">保存成功</string>
+    <string name="success_send">发送成功</string>
+    <string name="success_apply_sent">申请已发送</string>
+    <string name="success_modify">修改成功</string>
+    <string name="success_password_changed">密码修改成功</string>
+    <string name="success_password_reset">密码重置成功</string>
+    <string name="success_phone_bind">手机号码绑定成功</string>
+    <string name="success_email_bind">邮箱绑定成功</string>
+    <string name="success_captcha_sent">验证码已发送</string>
+    <string name="success_friend_accepted">已同意好友请求</string>
+    <string name="success_login">登录成功</string>
+    
+    <!-- ==================== 设置扩展 ==================== -->
+    <string name="setting_blacklist">黑名单</string>
+    <string name="setting_blacklist_empty">暂无黑名单</string>
+    
+    <!-- ==================== 好友申请 ==================== -->
+    <string name="friend_request_recall">撤回</string>
+    <string name="friend_request_recalled">您撤回了添加好友请求</string>
+    
+    <!-- ==================== 青少年模式 ==================== -->
+    <string name="teenager_intro">为呵护未成年人健康成长，推出青少年模式。该模式下部分功能将受限使用，请监护人主动设置。</string>
+    <string name="teenager_open">开 启</string>
+    <string name="teenager_enabled_title">青少年模式已开启</string>
+    <string name="teenager_enabled_tip">部分功能将受限使用</string>
+    <string name="teenager_close_btn">关闭青少年模式</string>
+    <string name="teenager_close_title">关闭青少年模式</string>
+    <string name="teenager_close_confirm">关闭后，将解除功能限制，确认关闭？</string>
+    <string name="teenager_set_password_label">设置独立密码</string>
+    <string name="teenager_set_password_tip">使用独立密码管理青少年模式</string>
+    <string name="teenager_confirm_password_label">确认独立密码</string>
+    <string name="teenager_verify_password_label">验证独立密码</string>
+
+    <!-- ==================== 选择器组件 ==================== -->
+    <string name="confirm_count">确定(%d)</string>
+    <string name="search_hint">搜索</string>
+
+    <!-- ==================== 默认名称 ==================== -->
+    <string name="default_friend">好友</string>
+    <string name="default_group">群聊</string>
+    <string name="default_group_call">群通话</string>
+    <string name="default_member">成员</string>
+    <string name="default_admin">管理员</string>
+    <string name="default_other">对方</string>
+    <string name="default_you">你</string>
+    <string name="system_notification">系统通知</string>
+    <string name="link_unsupported">暂不支持该链接</string>
+    <string name="link_parse_failed">链接解析失败</string>
+    <string name="scan_result_format">扫描结果: %s</string>
+    <string name="unknown">未知</string>
+    <string name="group_call_default_name">群通话</string>
+    <string name="error_not_logged_in">用户未登录</string>
+    
+    <!-- ==================== 通知渠道 ==================== -->
+    <string name="channel_message_name">消息通知</string>
+    <string name="channel_message_desc">新消息通知</string>
+    <string name="channel_call_name">通话通知</string>
+    <string name="channel_call_desc">音视频通话通知</string>
+    <string name="channel_service_name">后台服务</string>
+    <string name="channel_service_desc">保持应用在线</string>
+    
+    <!-- ==================== 保活服务 ==================== -->
+    <string name="keep_alive_notification_text">消息服务运行中</string>
+    <string name="keep_alive_battery_title">电池优化</string>
+    <string name="keep_alive_battery_message">为确保及时接收消息，建议加入电池优化白名单</string>
+    <string name="keep_alive_battery_go_settings">去设置</string>
+    <string name="setting_battery_optimization">电池优化白名单</string>
+    <string name="setting_battery_enabled">已开启</string>
+    <string name="setting_battery_disabled">未开启</string>
+    
+    <!-- 电池优化引导对话框 -->
+    <string name="battery_dialog_title">保持消息实时接收</string>
+    <string name="battery_dialog_message">为确保您能及时收到新消息，建议加入电池优化白名单。\n\n否则在后台时可能无法收到消息提醒。</string>
+    <string name="battery_dialog_go_settings">去设置</string>
+    <string name="battery_dialog_enabled_title">已开启电池优化白名单</string>
+    <string name="battery_dialog_enabled_message">您已加入电池优化白名单，可以正常接收后台消息。\n\n如需调整设置，请点击下方按钮。</string>
+    <string name="battery_dialog_view_settings">查看设置</string>
+
+    <!-- 图片翻译离线语言包管理（ML Kit Translate，与聊天图片 OCR 一致） -->
+    <string name="setting_translate_language_packs">图片翻译语言包</string>
+    <string name="translate_models_manage_title">语言包管理</string>
+    <string name="translate_model_manage_hint">下载后可用于聊天图片「提取并翻译」。英语为内置语言，其余语言可按需下载/删除。</string>
+    <string name="translate_model_lang_english">英语</string>
+    <string name="translate_model_lang_chinese">中文（简体）</string>
+    <string name="translate_model_lang_japanese">日语</string>
+    <string name="translate_model_lang_korean">韩语</string>
+    <string name="translate_model_lang_french">法语</string>
+    <string name="translate_model_lang_german">德语</string>
+    <string name="translate_model_lang_spanish">西班牙语</string>
+    <string name="translate_model_lang_russian">俄语</string>
+    <string name="translate_model_lang_arabic">阿拉伯语</string>
+    <string name="translate_model_lang_thai">泰语</string>
+    <string name="translate_model_lang_vietnamese">越南语</string>
+    <string name="translate_model_english">英语</string>
+    <string name="translate_model_chinese_offline">中文（简体）离线包</string>
+    <string name="translate_model_builtin">内置，无需下载</string>
+    <string name="translate_model_status_downloaded">已下载</string>
+    <string name="translate_model_status_not_downloaded">未下载</string>
+    <string name="translate_model_download">下载</string>
+    <string name="translate_model_delete">删除</string>
+    <string name="translate_model_busy_downloading">下载中…</string>
+    <string name="translate_model_busy_deleting">删除中…</string>
+    <string name="translate_model_delete_confirm_title">删除语言包</string>
+    <string name="translate_model_delete_confirm_message">删除后，在无网或弱网时聊天图片「提取并翻译」可能无法完成中英互译。需要时可重新下载。</string>
+    <string name="translate_model_footer">用于聊天图片「提取并翻译」。中文离线包约占用数十 MB 存储空间，英语为内置资源。</string>
+    <string name="translate_model_error">操作失败，请检查网络与 Google Play 服务后重试</string>
+
+    <string name="i18n_parse_tip_you">你</string>
+    <string name="i18n_tip_group_disband">%1$s解散了群聊</string>
+    <string name="i18n_tip_group_quit">%1$s退出了群聊</string>
+    <string name="i18n_tip_group_remove">%1$s将%2$s移出了群聊</string>
+    <string name="i18n_tip_group_invite">%1$s邀请%2$s加入了群聊</string>
+    <string name="i18n_tip_group_join_by_card">%1$s通过%2$s分享的名片加入了群聊</string>
+    <string name="i18n_tip_group_join_by_qr">%1$s通过%2$s分享的二维码加入了群聊</string>
+    <string name="i18n_tip_group_top_message">%1$s置顶了一条消息</string>
+    <string name="i18n_tip_group_muted_all">%1$s开启了全员禁言,只有群主和管理员可以发言</string>
+    <string name="i18n_tip_group_unmuted_all">%1$s解除了全员禁言</string>
+    <string name="i18n_tip_group_member_muted">%1$s开启了%2$s的禁言</string>
+    <string name="i18n_tip_group_member_unmuted">%1$s解除了%2$s的禁言</string>
+    <string name="i18n_tip_group_add_manager">%1$s成为本群管理员</string>
+    <string name="i18n_tip_group_remove_manager">%1$s被移除管理员身份</string>
+    <string name="i18n_tip_group_rtc_start">%1$s发起了通话</string>
+    <string name="i18n_tip_group_rtc_end">通话结束</string>
+    <string name="i18n_tip_group_banned">群聊因\'%1$s\'被封禁</string>
+    <string name="i18n_tip_group_unbanned">群聊已解封</string>
+    <string name="i18n_tip_group_user_banned">您的账号因\'%1$s\'被封禁</string>
+    <string name="i18n_tip_friend_became_friend">你们已成为好友，现在可以开始聊天了</string>
+    <string name="i18n_tip_friend_relation_removed">你们的好友关系已解除</string>
+    <string name="i18n_tip_recall_quote">引用内容已撤回</string>
+    <string name="i18n_tip_recall_self">%1$s撤回了一条消息</string>
+    <string name="i18n_tip_recall_by_other">%1$s撤回了%2$s的一条消息</string>
+    <string name="i18n_tip_recall_private_self">我撤回了一条消息</string>
+    <string name="i18n_tip_recall_private_other">对方撤回了一条消息</string>
+    <string name="i18n_merge_title_chat_history">聊天记录</string>
+    <string name="i18n_merge_title_group_chat_history">群聊\'%1$s\'的聊天记录</string>
+    <string name="i18n_merge_title_private_chat_history">\'%1$s\'和\'%2$s\'的聊天记录</string>
+    <string name="i18n_act_rtc_not_connected">未接通</string>
+    <string name="i18n_act_rtc_rejected">已拒绝</string>
+    <string name="i18n_act_rtc_cancelled">已取消</string>
+    <string name="i18n_act_rtc_duration">通话时长 %1$s</string>
+
+</resources>
+
