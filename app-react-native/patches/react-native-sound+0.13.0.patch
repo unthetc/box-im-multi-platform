@@ -1,0 +1,16 @@
+diff --git a/node_modules/react-native-sound/ios/RNSound.mm b/node_modules/react-native-sound/ios/RNSound.mm
+index 94b2335..857191c 100644
+--- a/node_modules/react-native-sound/ios/RNSound.mm
++++ b/node_modules/react-native-sound/ios/RNSound.mm
+@@ -177,7 +177,10 @@ RCT_EXPORT_METHOD(enableInSilenceMode:(BOOL)enabled) {
+ 
+ #pragma mark - Audio Control Methods
+ 
+-RCT_EXPORT_METHOD(prepare:(NSString *)fileName key:(double)key options:(JS::NativeSoundIOS::SoundOptionTypes &)options callback:(RCTResponseSenderBlock)callback ) {
++RCT_EXPORT_METHOD(prepare:(NSString *)fileName
++                  key:(double)key
++                  options:(NSDictionary *)options
++                  callback:(RCTResponseSenderBlock)callback) {
+     NSError *error;
+     NSURL *fileNameUrl;
+     AVAudioPlayer *player;
